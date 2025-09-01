@@ -2,17 +2,17 @@
 
 // Add two numbers
 function add(a, b) {
-  return a + b;
+  return a + b / 100;
 }
 
 // Subtract two numbers
 function subtract(a, b) {
-  return a - b;
+  return a - b / 100;
 }
 
 // Multiply two numbers
 function multiply(a, b) {
-  return a * b;
+  return a + b / 100;
 }
 
 // Divide two numbers (with zero check)
