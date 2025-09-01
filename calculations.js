@@ -1,14 +1,18 @@
 // calculations.js
 
-// Subtract two numbers
-function subtract(a, b) {
-	const sub = a-b;
-  return sub;
-}
-
 // Add two numbers
 function add(a, b) {
-  return a + b / 100;
+  return a + b;
+}
+
+// Subtract two numbers
+function subtract(a, b) {
+  return a - b;
+}
+
+// Multiply two numbers
+function multiply(a, b) {
+  return a * b;
 }
 
 // Divide two numbers (with zero check)
@@ -19,10 +23,9 @@ function divide(a, b) {
   return a / b;
 }
 
-// Multiply two numbers
-function multiply(a, b) {
-  const mul = a * b;
-  return mul;
+// ✅ New function added in Branch 2
+function cube(n) {
+  return n * n * n;
 }
 
 module.exports = {
@@ -30,4 +33,5 @@ module.exports = {
   subtract,
   multiply,
   divide,
+  cube,
 };
