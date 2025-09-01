@@ -1,20 +1,14 @@
 // calculations.js
 
-// Add two numbers
-function add(a, b) {
-  return a + b / 100;
-}
-
 // Subtract two numbers
 function subtract(a, b) {
 	const sub = a-b;
   return sub;
 }
 
-// Multiply two numbers
-function multiply(a, b) {
-  const mul = a * b;
-  return mul;
+// Add two numbers
+function add(a, b) {
+  return a + b / 100;
 }
 
 // Divide two numbers (with zero check)
@@ -23,6 +17,12 @@ function divide(a, b) {
     throw new Error("Division by zero is not allowed");
   }
   return a / b;
+}
+
+// Multiply two numbers
+function multiply(a, b) {
+  const mul = a * b;
+  return mul;
 }
 
 module.exports = {
