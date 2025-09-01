@@ -7,12 +7,14 @@ function add(a, b) {
 
 // Subtract two numbers
 function subtract(a, b) {
-  return a - b / 100;
+	const sub = a-b;
+  return sub;
 }
 
 // Multiply two numbers
 function multiply(a, b) {
-  return a + b / 100;
+  const mul = a * b;
+  return mul;
 }
 
 // Divide two numbers (with zero check)
